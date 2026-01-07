@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+h4 {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+}
+
+.task {
+    background-color: #f6efe7;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.tabsContainer {
+    display: flex;
+    background-color: #f6efe7;
+}
+
+.tabs {
+    width: 130px;
+    background-color: #5c7fa3;
+}
+
+.tab {
+    padding: 10px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tab.active {
+    background-color: #3e6489;
+    font-weight: bold;
+}
+
+.tabContent {
+    padding: 10px;
+    background-color: #f6efe7;
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.content {
+    display: none;
+}
+
+.content.active {
+    display: block;
+}
+
+.news {
+    background-color: #f6efe7;
+    padding: 10px 10px 10px 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.news h6 {
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+.news p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.news button {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: #e0d8cf;
+    color: #000000;
+    font-size: 12px;
+    padding: 3px 8px;
+}
+
+.trafficWrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.traffic {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f6efe7;
+}
+
+.light {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: grey;
+}
+
+#books {
+    margin: 0;
+    padding-left: 18px;
+}
+
+#books li {
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}

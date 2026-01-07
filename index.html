@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Події JS</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="task">
+    <h4>Завдання 1</h4>
+
+    <div class="tabsContainer">
+        <div class="tabs">
+            <div class="tab active" onclick="changeTab(event, 0)">HTML</div>
+            <div class="tab" onclick="changeTab(event, 1)">CSS</div>
+            <div class="tab" onclick="changeTab(event, 2)">JS</div>
+        </div>
+
+        
+        <div class="tabContent">
+            <div class="content active">
+                Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications.
+                With Cascading Style Sheets (CSS) and JavaScript, it forms a triad of cornerstone technologies for the World Wide Web.
+                Web browsers receive HTML documents from a web server or from local storage and render the documents into multimedia web pages.
+                HTML describes the structure of a web page semantically and originally included cues for the appearance of the document.
+                HTML elements are the building blocks of HTML pages.
+            </div>
+
+            <div class="content">
+                Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language like HTML.
+                CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.
+                CSS is designed to enable the separation of presentation and content, including layout, colors, and fonts.
+                This separation can improve content accessibility, provide more flexibility and control in the specification of presentation characteristics,
+                enable multiple web pages to share formatting by specifying the relevant CSS in a separate file.
+            </div>
+
+            <div class="content">
+                JavaScript, often abbreviated as JS, is a programming language that conforms to the ECMAScript specification.
+                JavaScript is high-level, often just-in-time compiled, and multi-paradigm.
+                It has curly-bracket syntax, dynamic typing, prototype-based object-orientation, and first-class functions.
+                Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web.
+            </div>
+        </div>
+    </div>
+</div>
+ 
+<div class="task">
+    <h4>Завдання 2</h4>
+    <div class="news">
+        <button onclick="removeNews(event)">
+            Remove
+        </button>
+        <h6>What is Lorem Ipsum?</h6>
+        <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+            when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+            It has survived not only five centuries, but also the leap into electronic typesetting,
+            remaining essentially unchanged.
+            It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
+            and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+        </p>
+    </div>
+
+    <div class="news">
+        <button onclick="removeNews(event)">
+            Remove
+        </button>
+        <h6>Why do we use it?</h6>
+        <p>
+            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+            The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters,
+            as opposed to using 'Content here, content here', making it look like readable English.
+            Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text,
+            and a search for 'lorem ipsum' will uncover many web sites still in their infancy.
+            Various versions have evolved over the years, sometimes by accident, sometimes on purpose.
+        </p>
+    </div>
+
+    <div class="news">
+        <button onclick="removeNews(event)">
+            Remove
+        </button>
+        <h6>Where does it come from?</h6>
+        <p>
+            Contrary to popular belief, Lorem Ipsum is not simply random text.
+            It has roots in a piece of classical Latin literature from 45 BC,
+            making it over 2000 years old.
+            Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia,
+            looked up one of the more obscure Latin words, consectetur,
+            from a Lorem Ipsum passage, and going through the cites of the word in classical literature,
+            discovered the undoubtable source.
+        </p>
+    </div>
+</div>
+
+<div class="task">
+    <h4>Завдання 3</h4>
+
+    <div class="trafficWrapper">
+        <div class="traffic">
+            <div class="light" id="red"></div>
+            <div class="light" id="yellow"></div>
+            <div class="light" id="green"></div>
+        </div>
+
+        <button id="nextBtn" class="btn btn-light">NEXT</button>
+    </div>
+</div>
+
+<div class="task">
+    <h4>Завдання 4</h4>
+
+    <ol id="books">
+        <li onclick="selectBook(event)">
+            "JavaScript for Kids: A Playful Introduction to Programming" by Nick Morgan
+        </li>
+        <li onclick="selectBook(event)">
+            "Eloquent JavaScript: A Modern Introduction to Programming" by Marijn Haverbeke
+        </li>
+        <li onclick="selectBook(event)">
+            "JavaScript: The Good Parts" by Douglas Crockford
+        </li>
+        <li onclick="selectBook(event)">
+            "Programming JavaScript Applications: Robust Web Architecture with Node, HTML5, and Modern JS Libraries" by Eric Elliott
+        </li>
+        <li onclick="selectBook(event)">
+            "Effective JavaScript: 68 Specific Ways to Harness the Power of JavaScript" by David Herman
+        </li>
+        <li onclick="selectBook(event)">
+            "JavaScript: The Definitive Guide" by David Flanagan
+        </li>
+        <li onclick="selectBook(event)">
+            "You Don’t Know JS" by Kyle Simpson
+        </li>
+    </ol>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
